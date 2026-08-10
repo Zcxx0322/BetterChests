@@ -1,0 +1,17 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "pattern": [
+        "CCC",
+        "CWC",
+        "CCC"
+    ],
+    "key": {
+        "W": { "item": "morechest:wood_chest" },
+        "C": { "item": "minecraft:copper_ingot" }
+    },
+    "result": {
+        "count": 1,
+        "id": "morechest:copper_chest"
+    }
+}

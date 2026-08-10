@@ -1,0 +1,11 @@
+{
+    "replace": false,
+    "values": [
+        "morechest:copper_chest",
+        "morechest:iron_chest",
+        "morechest:gold_chest",
+        "morechest:diamond_chest",
+        "morechest:emerald_chest",
+        "morechest:netherite_chest"
+    ]
+}

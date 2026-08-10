@@ -1,0 +1,17 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "pattern": [
+        "EEE",
+        "EDE",
+        "EEE"
+    ],
+    "key": {
+        "D": { "item": "morechest:diamond_chest" },
+        "E": { "item": "minecraft:emerald" }
+    },
+    "result": {
+        "count": 1,
+        "id": "morechest:emerald_chest"
+    }
+}

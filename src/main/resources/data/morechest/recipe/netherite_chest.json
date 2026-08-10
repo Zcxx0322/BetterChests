@@ -1,0 +1,17 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "pattern": [
+        "NNN",
+        "NEN",
+        "NNN"
+    ],
+    "key": {
+        "E": { "item": "morechest:emerald_chest" },
+        "N": { "item": "minecraft:netherite_ingot" }
+    },
+    "result": {
+        "count": 1,
+        "id": "morechest:netherite_chest"
+    }
+}

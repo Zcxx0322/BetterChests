@@ -1,0 +1,19 @@
+{
+    "itemGroup.morechest.tab": "More Chest Plus",
+
+    "block.morechest.wood_chest": "木质箱子",
+    "block.morechest.copper_chest": "铜箱子",
+    "block.morechest.iron_chest": "铁箱子",
+    "block.morechest.gold_chest": "金箱子",
+    "block.morechest.diamond_chest": "钻石箱子",
+    "block.morechest.emerald_chest": "绿宝石箱子",
+    "block.morechest.netherite_chest": "下界合金箱子",
+
+    "container.morechest.wood_chest": "木质箱子",
+    "container.morechest.copper_chest": "铜箱子",
+    "container.morechest.iron_chest": "铁箱子",
+    "container.morechest.gold_chest": "金箱子",
+    "container.morechest.diamond_chest": "钻石箱子",
+    "container.morechest.emerald_chest": "绿宝石箱子",
+    "container.morechest.netherite_chest": "下界合金箱子"
+}

@@ -1,0 +1,17 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "pattern": [
+        "GGG",
+        "GIG",
+        "GGG"
+    ],
+    "key": {
+        "I": { "item": "morechest:iron_chest" },
+        "G": { "item": "minecraft:gold_ingot" }
+    },
+    "result": {
+        "count": 1,
+        "id": "morechest:gold_chest"
+    }
+}

@@ -1,0 +1,17 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "pattern": [
+        "III",
+        "ICI",
+        "III"
+    ],
+    "key": {
+        "C": { "item": "morechest:copper_chest" },
+        "I": { "item": "minecraft:iron_ingot" }
+    },
+    "result": {
+        "count": 1,
+        "id": "morechest:iron_chest"
+    }
+}

@@ -1,0 +1,17 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "pattern": [
+        "PPP",
+        "PCP",
+        "PPP"
+    ],
+    "key": {
+        "C": { "item": "minecraft:chest" },
+        "P": { "item": "minecraft:oak_planks" }
+    },
+    "result": {
+        "count": 1,
+        "id": "morechest:wood_chest"
+    }
+}

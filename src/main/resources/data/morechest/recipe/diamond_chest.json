@@ -1,0 +1,17 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "pattern": [
+        "DDD",
+        "DGD",
+        "DDD"
+    ],
+    "key": {
+        "G": { "item": "morechest:gold_chest" },
+        "D": { "item": "minecraft:diamond" }
+    },
+    "result": {
+        "count": 1,
+        "id": "morechest:diamond_chest"
+    }
+}
